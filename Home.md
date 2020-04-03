@@ -4,6 +4,25 @@ Welcome to the magento-cloud-docker wiki!
 
 ## Building image
 
+You can build a custom Docker image from the source to test your changes.
+
+1. Build an image (PHP for example):
+
+```bash
+docker build -t test/php:7.2-cli ../magento-cloud-docker/images/php/7.2-cli
+```
+
+2. Create the extending file `docker-compose.override.yml` with the new images:
+
+```yaml
+version: '2.1'
+services:
+  build:
+    image: test/php:7.2-cli
+  deploy:
+    image: test/php:7.2-cli
+```
+
 ## Custom endpoint
 
 You can add the custom binary script like `./bin/dev-ece-docker` with the next content:
