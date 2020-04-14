@@ -1,5 +1,3 @@
-Welcome to the magento-cloud-docker wiki!
-
 # Development
 
 ## Building image
