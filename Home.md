@@ -50,5 +50,6 @@ Replace `MAGENTO_PROJECT` with a directory name containing an M2 project. This w
 
 # Branches
 
-- `develop` - represents the next minor release, new functionality and fixes
+- `develop` - represents the next minor release, new functionality, and fixes
 - `1.0` - represents current minor release, fixes only
+- `1.1` - represents next minor releas
